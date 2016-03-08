@@ -99,15 +99,14 @@ Property | Purpose
 	"nodes": [{
 		"id": 0,
 		"type": "text",
-		"name": "Caca",
+		"name": "NPC Name",
 		"link": 2,
 		"trueLink": 1,
 		"falseLink": 4,
 		"variable": "5",
 		"condition": ">",
 		"value": "12",
-		"name": "Caca",
-		"voice": "Danielle",
+		"voice": "", //_Holobunnies_Specific
 		"operation": "=",
 		"editor": {
 			"X": 0,
